@@ -19,6 +19,7 @@ function displayWeeks(data){
   const weeks = data.weeks;
     titleText ='';
     weeks.forEach(item => {
+      if (!item.title || item.title.trim() === '') return;
     const videoEmbedUrl = getYouTubeEmbedUrl(item.video_url);
         titleText += `
         <article class="archive-card">

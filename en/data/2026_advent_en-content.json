@@ -1,0 +1,94 @@
+{
+  "retreat_id": "advent-2026-lorenz",
+  "season_type": "advent",
+  "weeks": [
+    {
+      "woche_number": 0,
+      "slug": "woche-0",
+      "title": "God in the Present Moment",
+      "kurz_text": "Each year, Advent returns as a time when we prepare interiorly to celebrate Christmas, an unprecedented and decisive event for humanity: God became man among men. From his birth to his death on the Cross, the Son of God shared our human condition in every respect except sin. The days grow shorter, the nights grow longer, and the Church invites us to lift our eyes to the One who is coming. Each of us is called to watchfulness, conversion of heart, and renewal of life.",
+      "main_text": {
+        "en": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_en_week-0_header.jpg",
+      "video_url": "https://youtu.be/pEntDBZ-f3g",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-0_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-0_mobile.pdf",
+      "mail_link": "https://mailchi.mp/4ae19ff0e544/einladung-zu-adventexerzitien-online-7364078"
+    },
+    {
+      "woche_number": 1,
+      "slug": "woche-1",
+      "title": "Learning to Keep Awake Interiorly",
+      "kurz_text": "Advent begins with a call that runs throughout Scripture: “Keep awake!” (Mt 24:42; Mk 13:33–37; Lk 12:35–40). It’s an invitation to open our eyes and keep our hearts awake. In everyday language, keeping watch means staying awake while others sleep. In biblical language, watchfulness has a much deeper meaning. It describes the interior attitude of someone who remains attentive to God’s Word, open to his action, and ready to respond when he makes himself known.",
+      "main_text": "",
+      "bild_url": "../img/2026_advent/2026_advent_en_week-1_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-1_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-1_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_en_week-1"
+    },
+    {
+      "woche_number": 2,
+      "slug": "woche-2",
+      "title": "",
+      "kurz_text": "",
+      "main_text": {
+        "de": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_en_week-2_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-2_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-2_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_en_week-2"
+    },
+    {
+      "woche_number": 3,
+      "slug": "woche-3",
+      "title": "",
+      "kurz_text": "",
+      "main_text": {
+        "de": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_en_week-3_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-3_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-3_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_en_week-3"
+    },
+    {
+      "woche_number": 4,
+      "slug": "woche-4",
+      "title": "",
+      "kurz_text": "",
+      "main_text": {
+        "de": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_en_week-4_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-4_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-4_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_en_week-4"
+    },
+    {
+      "woche_number": 5,
+      "slug": "woche-5",
+      "title": "",
+      "kurz_text": "",
+      "main_text": {
+        "de": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_en_week-5_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-5_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/en/files/2026_advent/2026_advent_en_week-5_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_en_week-5"
+    }
+  ]
+}
