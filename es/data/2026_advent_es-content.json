@@ -1,0 +1,96 @@
+{
+  "retreat_id": "advent-2026-lorenz",
+  "season_type": "advent",
+  "weeks": [
+    {
+      "woche_number": 0,
+      "slug": "woche-0",
+      "title": "Dios en el instante presenteinstante presente",
+      "kurz_text": "Cada año, el Adviento vuelve como un tiempo en el que nos preparamos interiormente para celebrar la Navidad, acontecimiento extraordinario y decisivo para la humanidad: Dios se ha hecho hombre entre los hombres. Desde su nacimiento hasta su muerte en la Cruz, el Hijo de Dios compartió plenamente nuestra condición humana, excepto en el pecado.",
+      "main_text": {
+        "es": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_es_week-0_header.jpg",
+      "video_url": "https://youtu.be/pEntDBZ-f3g",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-0_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-0_mobile.pdf",
+      "mail_link": "https://mailchi.mp/e3bd6e4642ff/einladung-zu-adventexerzitien-online-7364086"
+    },
+    {
+      "woche_number": 1,
+      "slug": "woche-1",
+      "title": "Cultivar la vigilancia interior",
+      "kurz_text": "El tiempo de Adviento comienza con una llamada que recorre toda la Sagrada Escritura: «¡Velad!» (Mt 24,42; Mc 13,33-37; Lc 12,35-40). Es una invitación a abrir los ojos y a mantener despierto el corazón. En nuestro lenguaje cotidiano, velar significa permanecer despiertos mientras los demás duermen.",
+      "main_text": {
+        "es": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_es_week-1_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-1_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-1_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_es_week-1"
+    },
+    {
+      "woche_number": 2,
+      "slug": "woche-2",
+      "title": "De lo cotidiano a la vida litúrgica",
+      "kurz_text": "Como está escrito en el profeta Isaías: «Yo envío a mi mensajero delante de ti, el cual preparará tu camino; voz del que grita en el desierto: “Preparad el camino del Señor, enderezad sus senderos”»; se presentó Juan en el desierto bautizando y predicando un bautismo de conversión para el perdón de los pecados. ",
+      "main_text": {
+        "es": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_es_week-2_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-2_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-2_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_es_week-2"
+    },
+    {
+      "woche_number": 3,
+      "slug": "woche-3",
+      "title": "",
+      "kurz_text": "",
+      "main_text": {
+        "es": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_es_week-3_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-3_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-3_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_es_week-3"
+    },
+    {
+      "woche_number": 4,
+      "slug": "woche-4",
+      "title": "",
+      "kurz_text": "",
+      "main_text": {
+        "de": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_es_week-4_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-4_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-4_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_es_week-4"
+    },
+    {
+      "woche_number": 5,
+      "slug": "woche-5",
+      "title": "",
+      "kurz_text": "",
+      "main_text": {
+        "es": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_es_week-5_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-5_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/es/files/2026_advent/2026_advent_es_week-5_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_es_week-5"
+    }
+  ]
+}
