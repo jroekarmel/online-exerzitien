@@ -20,6 +20,7 @@ function displayWeeks(data){
     titleText ='';
     weeks.forEach(item => {
       if (!item.title || item.title.trim() === '') return;
+      if (item.publishdate && new Date(item.publishdate) > new Date()) return;
     const videoEmbedUrl = getYouTubeEmbedUrl(item.video_url);
         titleText += `
         <article class="archive-card">

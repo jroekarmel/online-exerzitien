@@ -144,7 +144,8 @@
     {
       "woche_number": 2,
       "slug": "woche-2",
-      "title": "",
+      "title": "Vom Alltag zum liturgischen Leben",
+      "publishdate": "2026-12-06",
       "kurz_text": "",
       "main_text": {
         "de": ""
@@ -154,7 +155,7 @@
       "podcast_url": "",
       "a4_pdf": "",
       "phone_pdf": "",
-      "mail_link": "https://mailchi.mp/karmel/2026_advent_de_week-2",
+      "mail_link": "https://mailchi.mp/edith-stein-gesellschaft/2026_advent_de_week-2",
       "days": [
         {
           "day_index": 1,
@@ -228,7 +229,8 @@
     {
       "woche_number": 3,
       "slug": "woche-3",
-      "title": "",
+      "title": "In der Freude der Gegenwart eintreten",
+      "publishdate":"2026-12-10",
       "kurz_text": "",
       "main_text": {
         "de": ""
@@ -312,7 +314,8 @@
     {
       "woche_number": 4,
       "slug": "woche-4",
-      "title": "",
+      "title": "Sich inmitten der Welt für die göttliche Gegenwart öffnen",
+      "publishdate": "2026-12-20",
       "kurz_text": "",
       "main_text": {
         "de": ""
@@ -396,7 +399,8 @@
     {
       "woche_number": 5,
       "slug": "woche-5",
-      "title": "",
+      "title": "Weihnachten: Von der Wachsamkeit zur Gegenwart Gottes",
+      "publishdate":"2026-12-24",
       "kurz_text": "",
       "main_text": {
         "de": ""
