@@ -1,0 +1,100 @@
+{
+  "retreat_id": "advent-2026-lorenz",
+  "season_type": "advent",
+  "weeks": [
+    {
+      "woche_number": 0,
+      "slug": "woche-0",
+      "title": "Dio nel momento presente",
+      "kurz_text": "Ogni anno l’Avvento ritorna come un tempo in cui ci prepariamo interiormente a celebrare il Natale, evento straordinario e decisivo per l’umanità: Dio si è fatto uomo tra gli uomini.",
+      "main_text": {
+        "it": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_it_week-0_header.jpg",
+      "video_url": "https://youtu.be/pEntDBZ-f3g",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-0_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-0_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/introduzioneavvento"
+    },
+    {
+      "woche_number": 1,
+      "slug": "woche-1",
+      "title": "Settimana 1: Coltivare la vigilanza interiore",
+      "kurz_text": "Il tempo dell’Avvento inizia con un appello che attraversa tutta la Scrittura: «Vegliate!» (Mt 24, 42; Mc 13, 33-37; Lc 12, 35-40). È un invito ad aprire gli occhi e a tenere il cuore vigile.",
+      "main_text": {
+        "it": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_it_week-1_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-1_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-1_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_it_week-1"
+    },
+    {
+      "woche_number": 2,
+      "slug": "woche-2",
+      "title": "Dalla vita quotidiana alla vita liturgica",
+      "publish_date": "2026-12-06",
+      "kurz_text": "La voce di Giovanni Battista risuona nel deserto: «Preparate la via del Signore». A un primo ascolto, queste parole sembrano invitarci a intraprendere grandi opere di conversione. Immaginiamo propositi eroici, cambiamenti spettacolari, rinunce eccezionali.",
+      "main_text": {
+        "it": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_it_week-2_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-2_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-2_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_it_week-2"
+    },
+    {
+      "woche_number": 3,
+      "slug": "woche-3",
+      "title": "Entrare nella gioia della Presenza",
+      "publish_date": "2026-12-13",
+      "kurz_text": "",
+      "main_text": {
+        "it": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_it_week-3_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-3_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-3_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_it_week-3"
+    },
+    {
+      "woche_number": 4,
+      "slug": "woche-4",
+      "title": "Accogliere la Presenza divina nel cuore del mondo",
+      "publish_date": "2026-12-20",
+      "kurz_text": "",
+      "main_text": {
+        "de": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_it_week-4_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-4_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-4_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_it_week-4"
+    },
+    {
+      "woche_number": 5,
+      "slug": "woche-5",
+      "title": "Natale: dal risveglio alla Presenza",
+      "publish_date": "2026-12-24",
+      "kurz_text": "",
+      "main_text": {
+        "it": ""
+      },
+      "bild_url": "../img/2026_advent/2026_advent_it_week-5_header.jpg",
+      "video_url": "",
+      "podcast_url": "",
+      "a4_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-5_A4.pdf",
+      "phone_pdf": "https://online-exerzitien.karmel.at/it/files/2026_advent/2026_advent_it_week-5_mobile.pdf",
+      "mail_link": "https://mailchi.mp/karmel/2026_advent_it_week-5"
+    }
+  ]
+}
